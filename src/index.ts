@@ -48,6 +48,7 @@ app.use(
 		},
 		allowMethods: ['GET', 'POST', 'OPTIONS'],
 		allowHeaders: ['Content-Type', 'Authorization'],
+		maxAge: 86400,
 	}),
 )
 
