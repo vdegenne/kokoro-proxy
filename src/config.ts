@@ -34,7 +34,7 @@ export const config = {
 
 	upstreamUrl: getUrl('KOKORO_URL', 'http://127.0.0.1:8880'),
 
-	cacheDir: resolve(process.env.CACHE_DIR ?? 'data'),
+	cacheDir: resolve(process.env.CACHE_DIR ?? 'data/kokoro'),
 
 	memoryCacheMaxBytes: getPositiveInteger('MEMORY_CACHE_MAX_BYTES', 100 * mib),
 
